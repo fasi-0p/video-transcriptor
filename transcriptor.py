@@ -82,9 +82,9 @@ def save_transcript(path, lines):
 # Main pipeline
 # ---------------------------
 
-videos_dir = "videos/"
-out_dir = "transcripts/"
-tmp_audio_dir = ".tmp_audio/"
+videos_dir = r"C:\Users\FASI OWAIZ AHMED\Desktop\transcriptor\videos"
+out_dir = r"C:\Users\FASI OWAIZ AHMED\Desktop\transcriptor\transcripts"
+tmp_audio_dir = r"C:\Users\FASI OWAIZ AHMED\Desktop\transcriptor\temp_audio"
 
 ensure_dir(videos_dir)
 ensure_dir(out_dir)
